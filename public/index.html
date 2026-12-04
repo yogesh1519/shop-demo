@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopDemo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>🛍️ ShopDemo</h1>
+  <button id="cartBtn" class="btn">Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<main>
+  <section class="controls">
+    <input id="search" type="search" placeholder="Search products..." aria-label="Search products">
+    <select id="category" aria-label="Category"></select>
+    <select id="sort" aria-label="Sort">
+      <option value="">Featured</option>
+      <option value="price_asc">Price: low to high</option>
+      <option value="price_desc">Price: high to low</option>
+      <option value="name">Name</option>
+    </select>
+  </section>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="muted" hidden>No products match your search.</p>
+</main>
+
+<div id="overlay" class="overlay" hidden></div>
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <h2 id="drawerTitle">Your cart</h2>
+    <button id="closeBtn" class="icon" aria-label="Close">✕</button>
+  </div>
+  <div id="drawerBody" class="drawer-body"></div>
+</aside>
+<div id="toast" class="toast" hidden></div>
+
+<footer class="muted foot">Demo project. No real payments are processed.</footer>
+<script src="app.js"></script>
+</body>
+</html>

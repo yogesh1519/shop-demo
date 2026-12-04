@@ -1,0 +1,16 @@
+[
+  { "id": 1,  "name": "Wireless Headphones",  "category": "Electronics", "price": 5999,  "emoji": "🎧", "color": "#dbeafe", "description": "Over-ear Bluetooth headphones with 30-hour battery life." },
+  { "id": 2,  "name": "Mechanical Keyboard",  "category": "Electronics", "price": 8900,  "emoji": "⌨️", "color": "#e0e7ff", "description": "Hot-swappable keys with tactile switches and RGB backlight." },
+  { "id": 3,  "name": "Smart Watch",          "category": "Electronics", "price": 12999, "emoji": "⌚", "color": "#ede9fe", "description": "Track steps, sleep and heart rate with a bright AMOLED display." },
+  { "id": 4,  "name": "Portable Speaker",     "category": "Electronics", "price": 3499,  "emoji": "🔊", "color": "#cffafe", "description": "Water-resistant speaker with deep bass and 12-hour playtime." },
+  { "id": 5,  "name": "Running Shoes",        "category": "Fashion",     "price": 7499,  "emoji": "👟", "color": "#fee2e2", "description": "Lightweight, breathable shoes with responsive cushioning." },
+  { "id": 6,  "name": "Denim Jacket",         "category": "Fashion",     "price": 6499,  "emoji": "🧥", "color": "#e0f2fe", "description": "Classic fit jacket in washed denim." },
+  { "id": 7,  "name": "Sunglasses",           "category": "Fashion",     "price": 1999,  "emoji": "🕶️", "color": "#fef9c3", "description": "UV400 polarized lenses in a lightweight frame." },
+  { "id": 8,  "name": "Everyday Backpack",    "category": "Fashion",     "price": 4599,  "emoji": "🎒", "color": "#ffedd5", "description": "25L backpack with laptop sleeve and hidden pocket." },
+  { "id": 9,  "name": "Ceramic Mug",          "category": "Home",        "price": 1299,  "emoji": "☕", "color": "#fef3c7", "description": "Handmade 350ml mug, dishwasher and microwave safe." },
+  { "id": 10, "name": "LED Desk Lamp",        "category": "Home",        "price": 2999,  "emoji": "💡", "color": "#fef08a", "description": "Dimmable lamp with three colour temperatures and USB port." },
+  { "id": 11, "name": "Plant Pot Set",        "category": "Home",        "price": 2199,  "emoji": "🪴", "color": "#dcfce7", "description": "Set of three minimalist pots with drainage trays." },
+  { "id": 12, "name": "Yoga Mat",             "category": "Sports",      "price": 2499,  "emoji": "🧘", "color": "#fce7f3", "description": "6mm non-slip mat with carry strap." },
+  { "id": 13, "name": "Water Bottle",         "category": "Sports",      "price": 1599,  "emoji": "🧴", "color": "#d1fae5", "description": "Insulated steel bottle that keeps drinks cold for 24 hours." },
+  { "id": 14, "name": "Dumbbell Set",         "category": "Sports",      "price": 4999,  "emoji": "🏋️", "color": "#e2e8f0", "description": "Adjustable pair, 2-10 kg, with quick-lock dials." }
+]
